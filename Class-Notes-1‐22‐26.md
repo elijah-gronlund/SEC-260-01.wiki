@@ -28,9 +28,8 @@ Web resource is the source of web content
 - /help/articles/how-do-i-set-uo-a-webpage.html
 
 **Absolute path**
-- http://example.com
-- http://example.com/graphics/image.png
-- http://example.com/help/articles/how-do-i-set-uo-a-webpage.html
-
+- `http://example.com`
+- `http://example.com/graphics/image.png`
+- `http://example.com/help/articles/how-do-i-set-uo-a-webpage.html`
 ---
 
