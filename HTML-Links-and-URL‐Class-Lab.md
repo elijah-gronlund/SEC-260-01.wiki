@@ -39,4 +39,4 @@ Recursively deletes files then directory specified without asking permission.
 ./specials
 
 - we can make these directories with a simple two lines of code or even 1 for that matter.
-`sudo -i && mkdir about && mkdir specials && mkdir locations && cd locations && mkdir Montreal && mkdir Detroit && mkdir Berlin && mkdir Burlington 
+`sudo -i && mkdir about && mkdir specials && mkdir locations && cd locations && mkdir Montreal && mkdir Detroit && mkdir Berlin && mkdir Burlington`
