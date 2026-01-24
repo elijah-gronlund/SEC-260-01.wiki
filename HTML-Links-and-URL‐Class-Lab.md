@@ -40,4 +40,15 @@ Recursively deletes files then directory specified without asking permission.
 
 - we can make these directories with a simple two lines of code or even 1 for that matter.
 
-`sudo -i && mkdir about && mkdir specials && mkdir locations && cd locations && mkdir Montreal && mkdir Detroit && mkdir Berlin && mkdir Burlington`
+`sudo -i && mkdir about && mkdir Specials && mkdir locations && cd locations && mkdir Montreal && mkdir Detroit && mkdir Berlin && mkdir Burlington`
+
+---
+
+- The base shell for each webpage is the following
+
+<img width="171" height="203" alt="image" src="https://github.com/user-attachments/assets/f5a71995-a404-44f9-84a8-714e82033fac" />
+
+- Some pages have a little more or a little less but this is the basic shell including a link to the locations page
+
+---
+
