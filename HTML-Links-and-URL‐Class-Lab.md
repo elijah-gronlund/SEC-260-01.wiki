@@ -49,6 +49,12 @@ Recursively deletes files then directory specified without asking permission.
 <img width="171" height="203" alt="image" src="https://github.com/user-attachments/assets/f5a71995-a404-44f9-84a8-714e82033fac" />
 
 - Some pages have a little more or a little less but this is the basic shell including a link to the locations page
+- Examples 
+
+<img width="447" height="192" alt="image" src="https://github.com/user-attachments/assets/3d38ded5-c0fc-4906-a6d6-8437cb7afcf2" />
+
+<img width="448" height="185" alt="image" src="https://github.com/user-attachments/assets/358f4078-e875-418f-a9dc-ef83d2b6ee5a" />
+
 
 ---
 
