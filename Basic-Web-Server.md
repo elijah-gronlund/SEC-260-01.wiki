@@ -18,3 +18,13 @@
 - Then make sure to ping google to ensure that you have no packet loss `ping -c1 google.com`
 - Now install Apache `dnf install -y httpd`
 - then we have to enable the http daemon so it starts on boot && start the appache service and checks it, all via a one liner. `sudo systemctl enable httpd && sudo systemctl start httpd && sudo systemctl status httpd | grep -i "active"`
+- Now wes have to let HTTP through out firewall `sudo firewall-cmd --permanent -add-port=80/tcp`
+- reload the firewall `sudo firewall-cmd --reload
+- Make sure to verify its open `sudo firewall-cmd --query-port=80/tcp (Should return yes)
+
+---
+### Testing your server
+
+---
+
+1.
