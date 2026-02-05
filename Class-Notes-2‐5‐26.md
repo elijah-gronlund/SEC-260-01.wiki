@@ -1,4 +1,4 @@
-### Digital Certificates 
+## Digital Certificates 
 
 - Provide:
 - Confidentiality: Contain the Public Key used for encryption 
@@ -9,7 +9,7 @@
 
 ---
 
-### How CA's work with TLS
+## How CA's work with TLS
 
 - CA has a Private/Public Key Pair 
 - Client(Alice) has a copy of the CA Public Key in trusted CA list 
