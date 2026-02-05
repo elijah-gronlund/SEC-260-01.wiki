@@ -15,3 +15,17 @@
 - Client(Alice) has a copy of the CA Public Key in trusted CA list 
 - Server(Bob) has its certificate signed by CA Private Key
 - Client knows that Server Certificate is valid by checking the signature with CA pub key  
+
+## Certificate Revocation
+
+- How do you know if a certificate has bee compromised should no longer be trusted 
+
+- 2 Common Methods
+
+- Certificate Revocation List(CRL): The Certificate Authority(CA) publishes a list with the certificates it has revoked 
+- Clients must check that website to verify that the cert is still valid 
+- Must parse the full list (can be 1000)s to see if the certificate is revoked
+- Online Certificate Status Protocol (OCSP)
+- Clients poll a web service for the specific certificate
+- This is the more efficient method 
+ 
