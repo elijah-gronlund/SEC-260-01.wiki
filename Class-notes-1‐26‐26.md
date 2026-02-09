@@ -12,7 +12,6 @@
 - GET, Get a document from the server, No message body 
 - HEAD, Get just the headers for a document from the server, No message body 
 - POST, Sent data to the server for processing, Yes message body 
-
 ---
 ### Status codes 
 - 100-199(Defined Range 100-101) Informational
