@@ -28,11 +28,16 @@
 
 - `openssl genrsa -out /root/ca.key 4096`
   - This creates a private key for our certificate authority 
-  - "openssl genrsa" Generates a RSA private key, "out /root/ca.key" is the location of the file, and '4096' is the size
+  - "openssl genrsa" Generates a RSA private key, 
+  - "out /root/ca.key" is the location of the file, and '4096' is the size
 
 - `openssl req -new -x509 -days 3650 -key /root/ca.key -out /root/cacert.pem`
   - This takes our private key and creates a self signed cert
-  - 'req -new` creates the new cert request '-x509' outputs a self signed cert instead of request '-days 3650' valid for 10 years '-key /root/ca.key' use this private key '-out /root/cacert.pem' output cert file
+  - 'req -new` creates the new cert request
+  - '-x509' outputs a self signed cert instead of request 
+  - '-days 3650' valid for 10 years 
+  - '-key /root/ca.key' use this private key 
+  - '-out /root/cacert.pem' outputs the selg singed cert
 
 - make sure to put in Joyce310 for Organization name, Unit Name, and Common Name 
 - We not have the file `cacert.pem` located at `/root/cacert.pem` This is now our public cert 
@@ -44,4 +49,20 @@
   - same as CA howeve rthis is only 2048 bits, private key created `/root/websrv.key`
 - `openssl req -new -key /root/websrv.key -out /root/websrv.csr`
   - uses web servers private key, outputs `/root/websrv.csr` 
-  - when prompeted enter 'Joyce310' for, Organization Name, Unit Name, and Common Name, leave challenge pass blank
+  - when prompted enter 'Joyce310' for, Organization Name, Unit Name, and Common Name, leave challenge pass blank
+
+---
+- Transferring Certificate request to CA 
+-( For warning I had a lot of trouble with this step. I tried to use scp in order to securly transfer the file over ssh however I could not since root log in was disabled. I tried to enable it but still had no luck with the file transfer so I simply copy and pasted it. ) 
+
+- I used my Kali VM in order to SSH, into both the CA and the Web Server. Then I copy and pasted the cert request over onto the CA 
+- `sudo cat /root/websrv.crt` Copy the contents of this file into an identical one on the CA  `sudo vi /root/websrv.crt`
+- Then on the CA I Signed the cert, `openssl x509 -req -in /root/websrv.csr -CA /root/cacert.pem -CAkey /root/ca.key -CAcreateserial -out /root/websrv.crt -days 365`
+  - '-in /root/websrv.csr' the request file 
+  - '-CA /root/cacert.pem' is CA self signed certificate
+  - '-CAkey /root/ca.key' CA private key
+  - '-CAcreateserial' create CA serial number file
+  - 'out /root/websrv.crt' Output the signed certificate 
+- new file created `/root/websrv.crt`
+
+- Then again use kali vm to copy the cert over 
