@@ -56,8 +56,8 @@
 -( For warning I had a lot of trouble with this step. I tried to use scp in order to securly transfer the file over ssh however I could not since root log in was disabled. I tried to enable it but still had no luck with the file transfer so I simply copy and pasted it. ) 
 
 - I used my Kali VM in order to SSH, into both the CA and the Web Server. Then I copy and pasted the cert request over onto the CA 
-- `sudo cat /root/websrv.crt` Copy the contents of this file into an identical one on the CA  `sudo vi /root/websrv.crt`
-- Then on the CA I Signed the cert, `openssl x509 -req -in /root/websrv.csr -CA /root/cacert.pem -CAkey /root/ca.key -CAcreateserial -out /root/websrv.crt -days 365`
+- `sudo cat /root/websrv.csr` Copy the contents of this file into an identical one on the CA  `sudo vi /root/websrv.csr`
+- Then on the CA I Signed the cert using the new copied over file, `openssl x509 -req -in /root/websrv.csr -CA /root/cacert.pem -CAkey /root/ca.key -CAcreateserial -out /root/websrv.crt -days 365`
   - '-in /root/websrv.csr' the request file 
   - '-CA /root/cacert.pem' is CA self signed certificate
   - '-CAkey /root/ca.key' CA private key
@@ -65,4 +65,5 @@
   - 'out /root/websrv.crt' Output the signed certificate 
 - new file created `/root/websrv.crt`
 
-- Then again use kali vm to copy the cert over 
+- Then again use kali VM to copy the cert over 
+
