@@ -1,4 +1,7 @@
 ### AI lab 
+<img width="630" height="626" alt="Screenshot 2024-12-09 030405" src="https://github.com/user-attachments/assets/04f7c5a1-f92a-4ddd-a879-4a8f0530a8f5" />
+
+
 ---
 
 - In this Lab we were tasked with using one AI agent to help us make a certificate and keys for my web server as well as well as certificate authority and then implement them.
