@@ -1,0 +1,47 @@
+### AI lab 
+---
+
+- In this Lab we were tasked with using one AI agent to help us make a certificate and keys for my web server as well as well as certificate authority and then implement them.
+
+---
+
+### The steps 
+
+* Create keys for both hosts
+* Set up Host 2 as a CA
+* Generate a certificate request on the web server
+* Transfer the request to the CA
+* CA signs the certificate
+* Transfer signed cert back to web server
+* Display final files with cat
+
+### Details
+
+* Organization Name: Joyce310
+* Organizational Unit: Joyce310
+* Common Name: Joyce310
+* NO passphrases
+* Record the private key password
+
+---
+- **(On Host 2 the CA)**
+
+- `openssl genrsa -out /root/ca.key 4096`
+  - This creates a private key for our certificate authority 
+  - "openssl genrsa" Generates a RSA private key, "out /root/ca.key" is the location of the file, and '4096' is the size
+
+- `openssl req -new -x509 -days 3650 -key /root/ca.key -out /root/cacert.pem`
+  - This takes our private key and creates a self signed cert
+  - 'req -new` creates the new cert request '-x509' outputs a self signed cert instead of request '-days 3650' valid for 10 years '-key /root/ca.key' use this private key '-out /root/cacert.pem' output cert file
+
+- make sure to put in Joyce310 for Organization name, Unit Name, and Common Name 
+- We not have the file `cacert.pem` located at `/root/cacert.pem` This is now our public cert 
+
+---
+- **(On Host 1 Web Server)**
+
+- `openssl genrsa -out /root/websrv.key 2048`
+  - same as CA howeve rthis is only 2048 bits, private key created `/root/websrv.key`
+- `openssl req -new -key /root/websrv.key -out /root/websrv.csr`
+  - uses web servers private key, outputs `/root/websrv.csr` 
+  - when prompeted enter 'Joyce310' for, Organization Name, Unit Name, and Common Name, leave challenge pass blank
