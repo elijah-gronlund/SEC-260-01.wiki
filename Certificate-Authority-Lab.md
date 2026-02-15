@@ -110,6 +110,7 @@
 
 - `sudo vi /etc/httpd/conf.d/ssl.conf`
 - Edit these files 
+
 <img width="749" height="386" alt="image" src="https://github.com/user-attachments/assets/1e4d72cc-ed64-47f0-a07a-dcb8d69f7ae3" />
 
 
