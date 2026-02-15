@@ -96,10 +96,10 @@
 - `cp websrv.key /etc/pki/tls/private`
 - We are also going to move over our CA Certificate 
   - `sudo cat /root/cacert.pem` on CA 
-  - `sudo vi /root/cacert.pem` on Web Server
+  - `sudo vi /root/server-chain.crt` on Web Server
 - We are also going to move it on the web server to the proper directory and give it the right perms
   - `sudo cp /root/cacert.pem /etc/pki/tls/certs/`
-  - `sudo chmod 644 /etc/pki/tls/certs/cacert.pem`
+  - `sudo chmod 644 /etc/pki/tls/certs/server-chain.crt`
 
 - Then we have to install mod-ssl for our appache server 
 - `yum -y install mod_ssl`
@@ -113,5 +113,16 @@
 
 <img width="749" height="386" alt="image" src="https://github.com/user-attachments/assets/1e4d72cc-ed64-47f0-a07a-dcb8d69f7ae3" />
 
+- test the file to make sure you have no syntax errors 
+- `sudo httpd -t`
+- once thats done open the firewall and restart apache 
+```
+sudo firewall-cmd --permanent --add-port=443/tcp
+sudo firewall-cmd --reload
 
+sudo systemctl restart httpd
+sudo systemctl status httpd 
+```
+
+- Then you should be all good!
 
