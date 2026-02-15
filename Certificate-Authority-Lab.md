@@ -86,3 +86,31 @@
   - `ls -l /root/ca.key /root/cacert.pem /root/websrv.csr /root/websrv.crt`
 - On Web Server 
   - `ls -l /root/websrv.key /root/websrv.crt`
+
+--- 
+
+##Setting up our webserver with HTTPS
+
+- Start by copying the files to the the following directory 
+- `cp websrv.crt /etc/pki/tls/certs`
+- `cp websrv.key /etc/pki/tls/private`
+- We are also going to move over our CA Certificate 
+  - `sudo cat /root/cacert.pem` on CA 
+  - `sudo vi /root/cacert.pem` on Web Server
+- We are also going to move it on the web server to the proper directory and give it the right perms
+  - `sudo cp /root/cacert.pem /etc/pki/tls/certs/`
+  - `sudo chmod 644 /etc/pki/tls/certs/cacert.pem`
+
+- Then we have to install mod-ssl for our appache server 
+- `yum -y install mod_ssl`
+- Once that is done we are going to edit the SSLconf file
+
+---
+## Editing Configs 
+
+- `sudo vi /etc/httpd/conf.d/ssl.conf`
+- Edit these files 
+<img width="749" height="386" alt="image" src="https://github.com/user-attachments/assets/1e4d72cc-ed64-47f0-a07a-dcb8d69f7ae3" />
+
+
+
