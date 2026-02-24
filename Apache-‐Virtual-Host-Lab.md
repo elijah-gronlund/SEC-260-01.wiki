@@ -80,7 +80,7 @@ At the bottom of the file add ip address and hostname
 ```
 e.g.
 
-> telnet 192.168.3.x 80
+> telnet 10.0.17.x 80
 GET / HTTP/1.1
 Host:lastname.com
 (enter)
