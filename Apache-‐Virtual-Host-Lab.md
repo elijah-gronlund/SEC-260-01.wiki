@@ -2,9 +2,9 @@
 ---
 For this lab I will be modifying my webpage so I am bale to have two webpages on the same ip address! Pretty cool right! Lets get to it.
 ---
-### Step 1 Vhosts
-
-- Create a vhosts directorty and subdirectories 
+## Part 1 Vhosts
+---
+### Step 1 create a vhosts directory and subdirectories 
 `mkdir /var/www/vhosts`
 `cd vhosts`
 (Now in /var/www/vhosts)
@@ -13,10 +13,11 @@ For this lab I will be modifying my webpage so I am bale to have two webpages on
     - `mkdir html`
       - `cd html` 
         - `vi index.html`
+
 <img width="274" height="163" alt="{596EF735-6F62-41E8-9B20-57BC6203A17E}" src="https://github.com/user-attachments/assets/3683b328-b91e-4611-b2d2-f6fac4f63c65" />
 
-`mkdir gronlund.com`
-- 'cd gronlund.com`
+- `mkdir gronlund.com`
+  - `cd gronlund.com`
     - `mkdir html`
       - `cd html` 
         - `vi index.html`
@@ -25,6 +26,22 @@ For this lab I will be modifying my webpage so I am bale to have two webpages on
 - This Should be what the new directory structure looks like 
 
 <img width="142" height="134" alt="{D5C88513-721D-4C0B-9497-461A5D7B6296}" src="https://github.com/user-attachments/assets/1f044864-608f-45cc-b6d0-a2901f889fb4" />
+---
+### Step 2 Create Apache configuration file for Virtual Host 
+---
+- Add the following content into `/etc/httpd/conf.d/gronlund.conf` 
+- Apache will automatically load all conf files from the conf.d directory
 
-  --`mkdir html`
+```
+<VirtualHost *:80>  (now it's 8008 or 8009) 
+        DocumentRoot "/var/www/vhosts/your-last-name.com/html"
+        ServerName lastname.com
+        ServerAlias www.lastname.com
 
+        <Directory /var/www/vhosts/lastname.com/html>
+                AllowOverride All
+                Options Indexes FollowSymLinks
+                Require all granted
+        </Directory>
+</VirtualHost>
+```
