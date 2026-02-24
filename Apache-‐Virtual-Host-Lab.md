@@ -26,9 +26,13 @@ For this lab I will be modifying my webpage so I am bale to have two webpages on
 - This Should be what the new directory structure looks like 
 
 <img width="142" height="134" alt="{D5C88513-721D-4C0B-9497-461A5D7B6296}" src="https://github.com/user-attachments/assets/1f044864-608f-45cc-b6d0-a2901f889fb4" />
+
 ---
+
 ### Step 2 Create Apache configuration file for Virtual Host 
+
 ---
+
 - Add the following content into `/etc/httpd/conf.d/gronlund.conf` 
 - Apache will automatically load all conf files from the conf.d directory
 
@@ -45,3 +49,14 @@ For this lab I will be modifying my webpage so I am bale to have two webpages on
         </Directory>
 </VirtualHost>
 ```
+<img width="702" height="48" alt="{9F685F46-99D2-42C6-B137-7CAE6AB0BED0}" src="https://github.com/user-attachments/assets/5c806a31-df2b-4f74-87b3-6c9d57088872" />
+
+---
+- elijah.conf
+<img width="348" height="160" alt="{C89E2B21-A736-4002-8385-91CC167D4E04}" src="https://github.com/user-attachments/assets/2d514b28-dd6a-46b2-8114-baad6e0d22da" />
+
+---
+- gronlund.conf
+<img width="364" height="170" alt="{1180839E-0089-408D-BD33-9F35CD78E80C}" src="https://github.com/user-attachments/assets/7df2ff8e-f557-4fa8-ab66-3a6b87b35213" />
+
+
