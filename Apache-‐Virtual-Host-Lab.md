@@ -77,6 +77,15 @@ At the bottom of the file add ip address and hostname
 
 <img width="378" height="218" alt="{8CE00AB5-39C7-4B20-BA10-D095E58AC345}" src="https://github.com/user-attachments/assets/529be986-d0c1-4af1-8f9c-3945ffdbd890" />
 
+```
+e.g.
+
+> telnet 192.168.3.x 80
+GET / HTTP/1.1
+Host:lastname.com
+(enter)
+(enter)
+```
 
 
 
