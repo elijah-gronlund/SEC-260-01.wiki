@@ -29,7 +29,7 @@ For this lab I will be modifying my webpage so I am bale to have two webpages on
 
 ---
 
-### Step 2 Create Apache configuration file for Virtual Host 
+### Step 2 Create Apache configuration file for Virtual Hots (elijah.com, and gronlund.com)
 
 ---
 
@@ -58,5 +58,25 @@ For this lab I will be modifying my webpage so I am bale to have two webpages on
 ---
 - gronlund.conf
 <img width="364" height="170" alt="{1180839E-0089-408D-BD33-9F35CD78E80C}" src="https://github.com/user-attachments/assets/7df2ff8e-f557-4fa8-ab66-3a6b87b35213" />
+
+- Restart httpd 
+- `systemctl restart httpd`
+
+---
+### Step 3 DNS Names
+
+- On Kali open a command line 
+- `cd /etc`
+- `sudo vi hosts`
+
+At the bottom of the file add ip address and hostname
+```
+192.168.x.x      first-name.com
+192.168.x.x      last-name.com
+```
+
+<img width="378" height="218" alt="{8CE00AB5-39C7-4B20-BA10-D095E58AC345}" src="https://github.com/user-attachments/assets/529be986-d0c1-4af1-8f9c-3945ffdbd890" />
+
+
 
 
