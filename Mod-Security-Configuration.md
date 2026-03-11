@@ -1,9 +1,4 @@
-### PAIN 
 
-
-- I have heard this lab is evil we shall see how evil it is 
-
----
 
 ## Part 1 Mod Security 
 
