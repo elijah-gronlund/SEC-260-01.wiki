@@ -52,4 +52,11 @@ sudo yum -y install mod_security_crs
 sudo systemctl restart httpd
 ```
 
+if everything worked correctly make sure with the following commands
+
+```
+sudo ls /etc/httpd/modsecurity.d/activated_rules
+sudo ls /var/log/httpd
+```
+
 
