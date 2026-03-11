@@ -20,3 +20,14 @@
 
 - Now check to make sure that the configuration file generated with the default set of rule. This configuration fille will be located inside the Apache custom modules folder "/etc/httpd/conf.d/mod_security.conf"
 
+```
+cd /etc/httpd/conf.d
+
+ll mod_security.conf
+
+sudo httpd -M | grep security
+
+```
+
+<img width="703" height="176" alt="image" src="https://github.com/user-attachments/assets/dd4940c7-86e4-4a0f-9c3d-0ff4079cbfef" />
+
