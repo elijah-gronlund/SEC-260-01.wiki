@@ -18,3 +18,5 @@
 
 <img width="642" height="129" alt="image" src="https://github.com/user-attachments/assets/e004eee2-729e-4f3e-9976-698664087caf" />
 
+- Now check to make sure that the configuration file generated with the default set of rule. This configuration fille will be located inside the Apache custom modules folder "/etc/httpd/conf.d/mod_security.conf"
+
