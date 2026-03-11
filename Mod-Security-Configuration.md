@@ -44,3 +44,12 @@ Now check the logs to make sure that mod security configured on restart
 Then we can check out Mod security coinfiguration in order to find the path of the folder containing activated rules.
 
 <img width="855" height="352" alt="image" src="https://github.com/user-attachments/assets/32ea1206-b8fe-4364-91d1-7901d78efedd" />
+
+Then we can install the core ruleset configurations. 
+
+```
+sudo yum -y install mod_security_crs 
+sudo systemctl restart httpd
+```
+
+
