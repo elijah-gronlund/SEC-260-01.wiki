@@ -45,3 +45,11 @@ What this script does it it makes 100 requests to the web server the 403 respons
 - Mod_evasive customization 
 
 Mod evasive can be customized in its conf file located at /etc/httpd/conf.d/mod_evasive.conf
+
+In this file there is a DOSPageCoun, this sets a threshold of how many times an IP can load a singl page during the DOSPageInterval, this default count is 2.
+
+- We are going to change the DOSPageInterval from 1 second to 20 seconds
+
+Then we can restart apache `sudo systemctl restart httpd`
+
+now on kali reload your webpage a few times, this should result in a Forbidden (403) 
