@@ -12,3 +12,5 @@ First thing we need to do is install Mod_evasive This is the new install since i
 After that we can check to make sure it was installed 
 
 `ls -al /etc/httpd/conf.d/mod_evasive.conf`
+
+Now we have to check our conf file to make sure it will load with apache 
