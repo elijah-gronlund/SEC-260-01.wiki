@@ -53,3 +53,6 @@ In this file there is a DOSPageCoun, this sets a threshold of how many times an 
 Then we can restart apache `sudo systemctl restart httpd`
 
 now on kali reload your webpage a few times, this should result in a Forbidden (403) 
+
+<img width="568" height="78" alt="image" src="https://github.com/user-attachments/assets/5b6d2ded-4e54-42c5-9fb1-8a3435de44b7" />
+
