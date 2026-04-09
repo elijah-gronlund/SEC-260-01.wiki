@@ -51,3 +51,5 @@ $command2($command1);
 ?>
 
 ```
+
+<img width="433" height="261" alt="image" src="https://github.com/user-attachments/assets/e69c388b-cf50-4706-a510-98a6f06d06cb" />
