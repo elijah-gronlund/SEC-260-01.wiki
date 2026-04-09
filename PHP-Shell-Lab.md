@@ -5,3 +5,16 @@ Before this event make sure that mod_security is disabled so that we are able to
 
 - <img width="499" height="137" alt="Screenshot 2026-04-07 211837" src="https://github.com/user-attachments/assets/f2b13d4e-6987-4ac4-a2f3-8d36169e8504" />
 
+## Installing PHP 
+
+```
+yum install php php-common php-cli php-curl php-v 
+systemctl restart httpd
+
+```
+Create a basic php file and access it from the web browser (changing index.html to index.php via the `mv` command):
+
+<img width="434" height="118" alt="image" src="https://github.com/user-attachments/assets/4b3bd9cb-5e8d-43c3-986d-b5efeeee13c7" />
+
+-
+<img width="610" height="326" alt="image" src="https://github.com/user-attachments/assets/b4d7fd6e-5eb2-46c5-ba8c-00c62ce4f4a6" />
